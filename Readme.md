@@ -9,3 +9,8 @@ A WordPress plugin to display the status of your Uptime Robot monitors with upti
 3. Create a `.env` file in the plugin directory with your Uptime Robot API key:
 4. Activate the plugin through the 'Plugins' screen in WordPress.
 5. Use the shortcode `[uptime_robot_status]` to display the uptime status on any page or post.
+
+
+## License
+
+MIT. See [LICENSE](LICENSE).
