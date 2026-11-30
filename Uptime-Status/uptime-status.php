@@ -5,8 +5,8 @@ Plugin source: https://github.com/SpaceFoon/uptime-check
 Description: A WordPress plugin to display the status of your Uptime Robot monitors with uptimerobot.com's API.
 Version: 1.0
 Author: SpaceFoon
-License: GPL2
-License URI: https://www.gnu.org/licenses/gpl-2.0.html
+License: MIT
+License URI: https://opensource.org/license/mit
 */
 
 // Hook to add setting link under settings
